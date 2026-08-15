@@ -1,0 +1,58 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky1" x1="600" y1="0" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F2E8"/>
+      <stop offset="1" stop-color="#E7F1F4"/>
+    </linearGradient>
+    <linearGradient id="roof1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1C2A2D"/>
+      <stop offset="1" stop-color="#0E1719"/>
+    </linearGradient>
+    <linearGradient id="panel1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F7B500"/>
+      <stop offset="1" stop-color="#DB8E00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky1)"/>
+  <circle cx="930" cy="160" r="82" fill="#F9E19A" opacity="0.7"/>
+  <rect x="0" y="610" width="1200" height="290" fill="#D8E7D1"/>
+  <path d="M0 710L220 555L420 710H0Z" fill="url(#roof1)"/>
+  <path d="M270 710L430 550L640 710H270Z" fill="url(#roof1)" opacity="0.9"/>
+  <path d="M610 710L760 560L1000 710H610Z" fill="url(#roof1)"/>
+  <path d="M980 710L1090 615L1200 710H980Z" fill="url(#roof1)" opacity="0.8"/>
+
+  <g opacity="0.95">
+    <rect x="165" y="650" width="170" height="90" rx="12" fill="#E8F4F6" stroke="#94B0B8" stroke-width="6"/>
+    <rect x="185" y="670" width="130" height="22" rx="6" fill="url(#panel1)"/>
+    <rect x="185" y="700" width="130" height="22" rx="6" fill="url(#panel1)"/>
+    <rect x="355" y="620" width="220" height="120" rx="12" fill="#E8F4F6" stroke="#94B0B8" stroke-width="6"/>
+    <rect x="385" y="646" width="160" height="18" rx="6" fill="url(#panel1)"/>
+    <rect x="385" y="676" width="160" height="18" rx="6" fill="url(#panel1)"/>
+    <rect x="625" y="600" width="260" height="140" rx="12" fill="#E8F4F6" stroke="#94B0B8" stroke-width="6"/>
+    <rect x="655" y="630" width="200" height="18" rx="6" fill="url(#panel1)"/>
+    <rect x="655" y="664" width="200" height="18" rx="6" fill="url(#panel1)"/>
+    <rect x="655" y="698" width="200" height="18" rx="6" fill="url(#panel1)"/>
+  </g>
+
+  <g>
+    <rect x="118" y="420" width="290" height="160" rx="16" fill="#F8F4EC" stroke="#D2B470" stroke-width="8"/>
+    <rect x="145" y="445" width="238" height="94" rx="10" fill="#184E5D"/>
+    <rect x="168" y="465" width="180" height="16" rx="8" fill="#F7B500"/>
+    <rect x="168" y="492" width="150" height="16" rx="8" fill="#F7B500" opacity="0.9"/>
+    <circle cx="366" cy="440" r="22" fill="#F7B500"/>
+  </g>
+
+  <g>
+    <rect x="792" y="425" width="210" height="170" rx="18" fill="#F8F4EC" stroke="#D2B470" stroke-width="8"/>
+    <rect x="815" y="452" width="165" height="115" rx="12" fill="#2D5D68"/>
+    <rect x="837" y="480" width="120" height="14" rx="7" fill="#F7B500"/>
+    <rect x="837" y="510" width="90" height="14" rx="7" fill="#F7B500" opacity="0.9"/>
+  </g>
+
+  <g opacity="0.9">
+    <path d="M200 260L270 220L340 260V325H200V260Z" fill="#F7B500" opacity="0.25"/>
+    <path d="M780 280L860 238L940 280V340H780V280Z" fill="#F7B500" opacity="0.2"/>
+  </g>
+
+  <text x="600" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#1B2A2E" font-weight="700" letter-spacing="6">SOLAR SHOWROOM</text>
+</svg>

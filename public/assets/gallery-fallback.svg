@@ -1,0 +1,24 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fallbackBg" x1="600" y1="0" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F1E7"/>
+      <stop offset="1" stop-color="#E7F1F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#fallbackBg)"/>
+  <circle cx="954" cy="156" r="90" fill="#F5D57A" opacity="0.7"/>
+  <rect x="0" y="650" width="1200" height="250" fill="#D4E7D2"/>
+  <path d="M80 650L310 450H540L710 650H80Z" fill="#1E3A46"/>
+  <path d="M500 650L770 420H1060L1200 650H500Z" fill="#284F5B"/>
+  <g>
+    <rect x="200" y="500" width="290" height="120" rx="18" fill="#F8F4EC" stroke="#D4B668" stroke-width="8"/>
+    <rect x="232" y="528" width="230" height="64" rx="10" fill="#234B5C"/>
+    <rect x="268" y="548" width="160" height="13" rx="6.5" fill="#F8B504"/>
+  </g>
+  <g>
+    <rect x="720" y="455" width="240" height="135" rx="18" fill="#F8F4EC" stroke="#D4B668" stroke-width="8"/>
+    <rect x="754" y="490" width="170" height="62" rx="8" fill="#234B5C"/>
+    <rect x="780" y="512" width="120" height="12" rx="6" fill="#F8B504"/>
+  </g>
+  <text x="600" y="140" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#182F39" font-weight="700" letter-spacing="5">EXULTED EAGLES</text>
+</svg>
