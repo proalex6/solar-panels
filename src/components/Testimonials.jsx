@@ -1,24 +1,21 @@
-const reviews = [
+const highlights = [
   {
-    stars: '★★★★★',
-    quote: '"Our clinic used to shut equipment down every outage. The MPPT setup they installed has run for eight months without one complaint from staff."',
-    initials: 'AF',
-    name: 'Adaeze F.',
-    role: 'Clinic owner, Lagos',
+    stat: '10+ Years',
+    title: 'Industry Experience',
+    desc: 'Over a decade of hands-on solar engineering, inverter sizing, and reliable energy installations across Nigeria.',
+    badge: 'Established Track Record',
   },
   {
-    stars: '★★★★★',
-    quote: '"They came, measured our actual usage, and talked us out of an oversized system we almost bought elsewhere. Installation took a day and a half."',
-    initials: 'TO',
-    name: 'Tunde O.',
-    role: 'Homeowner',
+    stat: '3,000+',
+    title: 'Systems Installed',
+    desc: 'From residential homes and medical clinics to commercial estates, powering thousands of sites with dependable solar setups.',
+    badge: 'Homes & Businesses',
   },
   {
-    stars: '★★★★★',
-    quote: '"The automatic gate and street lights were a small job for them but they treated it like a big one. Maintenance visit came exactly when scheduled."',
-    initials: 'CE',
-    name: 'Chioma E.',
-    role: 'Estate manager',
+    stat: '100%',
+    title: 'Certified Technicians',
+    desc: 'Every system is installed and maintained by our own certified in-house technical team — no outsourcing or handoffs to strangers.',
+    badge: 'Nationwide Support',
   },
 ];
 
@@ -28,23 +25,22 @@ function Testimonials() {
       <div className="wrap">
         <div className="sec-head reveal">
           <div>
-            <div className="eyebrow">Customer reviews</div>
-            <h2>What people say after the lights stay on.</h2>
+            <div className="eyebrow">Proven Experience</div>
+            <h2>10+ years of reliable solar engineering.</h2>
           </div>
-          <p className="desc">A few notes from homeowners and business owners we've installed for.</p>
+          <p className="desc">
+            Decade of hands-on expertise, certified installations, and dependable nationwide support to keep your power running 24/7.
+          </p>
         </div>
 
         <div className="testi-grid">
-          {reviews.map((review) => (
-            <div className="testi-card reveal" key={review.name}>
-              <div className="stars">{review.stars}</div>
-              <p className="quote">{review.quote}</p>
-              <div className="testi-who">
-                <div className="avatar">{review.initials}</div>
-                <div>
-                  <b>{review.name}</b>
-                  <span>{review.role}</span>
-                </div>
+          {highlights.map((item) => (
+            <div className="testi-card reveal" key={item.title}>
+              <div className="exp-stat">{item.stat}</div>
+              <h3 className="exp-title">{item.title}</h3>
+              <p className="exp-desc">{item.desc}</p>
+              <div className="exp-badge">
+                <span>{item.badge}</span>
               </div>
             </div>
           ))}

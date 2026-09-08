@@ -17,7 +17,7 @@ function Navbar() {
     { href: '#services', label: 'Services' },
     { href: '#gallery', label: 'Gallery' },
     { href: '#about', label: 'About' },
-    { href: '#testimonials', label: 'Reviews' },
+    { href: '#testimonials', label: 'Experience' },
     { href: '#contact', label: 'Contact' },
   ];
 

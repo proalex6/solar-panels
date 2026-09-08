@@ -544,25 +544,50 @@ nav.links a:hover::after, .links a:hover::after { width: 100%; }
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 28px;
-}
-.stars { color: var(--sun-deep); letter-spacing: 2px; font-size: 14px; }
-.testi-card p.quote { margin-top: 16px; font-size: 15px; color: var(--ink); line-height: 1.65; }
-.testi-who { margin-top: 20px; display: flex; align-items: center; gap: 12px; }
-.avatar {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--sun);
   display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--mono);
-  font-weight: 600;
-  font-size: 13px;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.testi-who b { display: block; font-size: 14px; }
-.testi-who span { font-size: 12px; color: var(--ink-50); }
+.testi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -12px rgba(23,19,15,0.12);
+}
+.exp-stat {
+  font-family: var(--mono);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--ember);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+.exp-title {
+  margin: 14px 0 8px;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+  font-family: var(--display);
+}
+.exp-desc {
+  font-size: 14.5px;
+  color: var(--ink-70);
+  line-height: 1.6;
+  flex-grow: 1;
+}
+.exp-badge {
+  margin-top: 20px;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ember-deep);
+  background: rgba(214, 40, 40, 0.08);
+  border: 1px solid rgba(214, 40, 40, 0.16);
+  border-radius: 999px;
+  padding: 4px 12px;
+  letter-spacing: 0.02em;
+}
 
 .quote-section {
   background: linear-gradient(135deg, var(--ember) 0%, var(--ember-deep) 100%);

@@ -33,7 +33,7 @@ function Footer() {
             <ul>
               <li><a href="#about">About us</a></li>
               <li><a href="#gallery">Showroom &amp; gallery</a></li>
-              <li><a href="#testimonials">Customer reviews</a></li>
+              <li><a href="#testimonials">Experience</a></li>
               <li><a href="#quote">Get a quote</a></li>
             </ul>
           </div>
